@@ -1,4 +1,4 @@
-# ÖYG Python Atölyesi | Ödev 02 · Çarpım Tablosu
+# ÖYG Python Ödevi| Ödev 02 · Çarpım Tablosu
 # 7–13 Aralık 2026
 # 1’den 10’a kadar olan sayıların birbirleriyle çarpımını
 # (1 × 1’den 10 × 10’a kadar) hesaplayan ve sonuçları ekrana yazdıran
