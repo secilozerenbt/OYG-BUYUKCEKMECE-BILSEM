@@ -2,6 +2,16 @@
 
 **Büyükçekmece Bilim ve Sanat Merkezi · OYG Python Atölyesi**
 
+## Ödev 02 · Çarpım tablosu (7–13 Aralık 2026)
+
+1’den 10’a kadar olan sayıların birbirleriyle çarpımını (1 × 1’den 10 × 10’a kadar) hesaplayan ve sonuçları ekrana yazdıran Python programını **yalnızca 3 satır kod** kullanarak yazınız.
+
+Her işlem ayrı satırda gösterilmeli ve toplam 100 çarpma işlemi yazdırılmalıdır. Örnek çıktı: `1 x 1 = 1`, `1 x 2 = 2`, …, `10 x 10 = 100`.
+
+Ödev dosyası: [carpim_tablosu.py](odev-02-carpim-tablosu/carpim_tablosu.py)
+
+---
+
 ## Ödev 01 · For döngüsü ile toplama
 
 **Öğretmen: Seçil Özeren**
