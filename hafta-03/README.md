@@ -8,7 +8,7 @@ Bu haftanın görevleri [Sınıf listesi](soru1_sinif_listesi.py), [Not ortalama
 
 ## Ödevlerini nasıl teslim edeceksin?
 
-Soruları ve ipuçlarını bu sayfadan oku. **Çözümlerini daha önce öğretmeninle paylaştığın kendi GitHub depona kaydet.**
+Soruları ve ipuçlarını bu sayfadan oku. **Çözümlerini daha önce benimle paylaştığın kendi GitHub depona kaydet.**
 
 [Önceki ödevlerin](../README.md) çözümlerini de aynı depoda haftalarına göre düzenle. Her sorunun çözümünü ilgili haftanın klasöründe ayrı bir `.py` dosyasına kaydet.
 
@@ -25,7 +25,7 @@ Soruları ve ipuçlarını bu sayfadan oku. **Çözümlerini daha önce öğretm
 3. Çözümünü yaz ve **Commit changes** ile kaydet.
 4. Deponun ana sayfasına dönüp diğer iki çözümü de aynı şekilde `hafta-03/soru2.py` ve `hafta-03/soru3.py` dosyalarına kaydet.
 
-Programlarını çalıştırıp sonuçları kontrol et. Öğretmeninle paylaştığın depo bağlantısını yeniden göndermene gerek yok. Çalışmalarını haftalara göre düzenlediğinde öğretmenin gelişimini takip edebilir ve ihtiyacına göre geri bildirim verebilir.
+Programlarını çalıştırıp sonuçları kontrol et. Benimle paylaştığın depo bağlantısını yeniden göndermene gerek yok. Çalışmalarını haftalara göre düzenlediğinde gelişimini takip edebiliyor ve sana özel geri bildirim verebiliyorum.
 
 ## ⭐ 1. [Sınıf listesi](soru1_sinif_listesi.py) · Başlangıç
 

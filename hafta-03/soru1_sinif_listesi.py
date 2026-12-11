@@ -7,5 +7,5 @@
 #
 # İpucu: for isim in arkadaslar:
 
-# Çözümünü öğretmeninle paylaştığın kendi GitHub depona kaydet.
+# Çözümünü benimle paylaştığın kendi GitHub depona kaydet.
 # Örnek dosya yolu: hafta-03/soru1.py

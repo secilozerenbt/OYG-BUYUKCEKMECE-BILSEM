@@ -6,7 +6,7 @@
 
 Bu haftanın üç görevi **Sınıf listesi**, **Not ortalaması** ve **Tahmin oyunu+**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-03).
 
-Çözümlerinizi daha önce öğretmeninizle paylaştığınız **kendi GitHub deponuza** kaydedin. İlk üç haftanın çalışmalarını sırasıyla `hafta-01`, `hafta-02` ve `hafta-03` klasörlerinde düzenleyin. Önceki ödevlerde geçen “Kodunuzu aşağıya yazınız” ifadesi kendi deponuzdaki dosyalar için geçerlidir.
+Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuza** kaydedin. İlk üç haftanın çalışmalarını sırasıyla `hafta-01`, `hafta-02` ve `hafta-03` klasörlerinde düzenleyin. Önceki ödevlerde geçen “Kodunuzu aşağıya yazınız” ifadesi kendi deponuzdaki dosyalar için geçerlidir.
 
 ---
 
