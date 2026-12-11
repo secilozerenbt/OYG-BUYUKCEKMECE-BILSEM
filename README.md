@@ -1,6 +1,14 @@
 # OYG-BUYUKCEKMECE-BILSEM
 
-**Büyükçekmece Bilim ve Sanat Merkezi · OYG Python Atölyesi**
+**Büyükçekmece Bilim ve Sanat Merkezi · ÖYG 1 Programı · Bilişim Teknolojileri Dersi**
+
+## [Ödev 03 · Python’da listeler ve döngüler](hafta-03)
+
+Bu haftanın üç görevi **Sınıf listesi**, **Not ortalaması** ve **Tahmin oyunu+**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-03).
+
+Çözümlerinizi daha önce öğretmeninizle paylaştığınız **kendi GitHub deponuza** kaydedin. İlk üç haftanın çalışmalarını sırasıyla `hafta-01`, `hafta-02` ve `hafta-03` klasörlerinde düzenleyin. Önceki ödevlerde geçen “Kodunuzu aşağıya yazınız” ifadesi kendi deponuzdaki dosyalar için geçerlidir.
+
+---
 
 ## Ödev 02 · Çarpım tablosu (7–13 Aralık 2026)
 
