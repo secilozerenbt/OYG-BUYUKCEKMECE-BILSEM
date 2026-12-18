@@ -2,9 +2,17 @@
 
 **Büyükçekmece Bilim ve Sanat Merkezi · ÖYG 1 Programı · Bilişim Teknolojileri Dersi**
 
+## [Ödev 04 · Python’da sözlükler](hafta-04)
+
+Bu haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri ekleme**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-04).
+
+Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuzda** `hafta-04` klasörüne kaydedin.
+
+---
+
 ## [Ödev 03 · Python’da listeler ve döngüler](hafta-03)
 
-Bu haftanın üç görevi **Sınıf listesi**, **Not ortalaması** ve **Tahmin oyunu+**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-03).
+Üçüncü haftanın üç görevi **Sınıf listesi**, **Not ortalaması** ve **Tahmin oyunu+**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-03).
 
 Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuza** kaydedin. İlk üç haftanın çalışmalarını sırasıyla `hafta-01`, `hafta-02` ve `hafta-03` klasörlerinde düzenleyin. Önceki ödevlerde geçen “Kodunuzu aşağıya yazınız” ifadesi kendi deponuzdaki dosyalar için geçerlidir.
 
