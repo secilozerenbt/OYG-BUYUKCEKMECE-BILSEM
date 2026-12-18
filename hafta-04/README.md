@@ -1,6 +1,6 @@
 # ÖYG 1 Programı · Bilişim Teknolojileri Dersi
 
-**Büyükçekmece BİLSEM · 4. Hafta · 14–20 Aralık 2026**
+**Büyükçekmece BİLSEM · 4. Hafta · 18–24 Aralık 2026**
 
 ## Python’da sözlükler
 
