@@ -6,6 +6,8 @@
 
 ## [Ödev 05 · Python’da metinler ve palindrom](hafta-05)
 
+**Ders sunumu:** [Metinler ve palindrom (PDF)](hafta-05/sunum-metinler-ve-palindrom.pdf)
+
 Bu haftanın üç görevi **İsim kartı**, **Palindrom dedektifi** ve **Palindrom cümle**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-05).
 
 Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuzda** `hafta-05` klasörüne kaydedin.
@@ -13,6 +15,8 @@ Bu haftanın üç görevi **İsim kartı**, **Palindrom dedektifi** ve **Palindr
 ---
 
 ## [Ödev 04 · Python’da sözlükler](hafta-04)
+
+**Ders sunumu:** [Sözlükler (PDF)](hafta-04/sunum-sozlukler.pdf)
 
 Dördüncü haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri ekleme**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-04).
 
@@ -22,6 +26,8 @@ Dördüncü haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri e
 
 ## [Ödev 03 · Python’da listeler ve döngüler](hafta-03)
 
+**Ders sunumu:** [Listeler ve döngüler (PDF)](hafta-03/sunum-listeler-ve-donguler.pdf)
+
 Üçüncü haftanın üç görevi **Sınıf listesi**, **Not ortalaması** ve **Tahmin oyunu+**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-03).
 
 Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuza** kaydedin. İlk üç haftanın çalışmalarını sırasıyla `hafta-01`, `hafta-02` ve `hafta-03` klasörlerinde düzenleyin. Önceki ödevlerde geçen “Kodunuzu aşağıya yazınız” ifadesi kendi deponuzdaki dosyalar için geçerlidir.
@@ -29,6 +35,8 @@ Dördüncü haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri e
 ---
 
 ## Ödev 02 · Çarpım tablosu (7–13 Aralık 2026)
+
+**Ders sunumu:** [İç içe döngüler (PDF)](hafta-02/sunum-ic-ice-donguler.pdf)
 
 1’den 10’a kadar olan sayıların birbirleriyle çarpımını (1 × 1’den 10 × 10’a kadar) hesaplayan ve sonuçları ekrana yazdıran Python programını **yalnızca 3 satır kod** kullanarak yazınız.
 
@@ -39,6 +47,8 @@ Her işlem ayrı satırda gösterilmeli ve toplam 100 çarpma işlemi yazdırıl
 ---
 
 ## Ödev 01 · For döngüsü ile toplama
+
+**Ders sunumu:** [for döngüsü ve range (PDF)](hafta-01/sunum-for-dongusu-ve-range.pdf)
 
 **Öğretmen: Seçil Özeren**
 

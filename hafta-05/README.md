@@ -4,6 +4,8 @@
 
 **Son teslim tarihi: 7 Ocak 2027 Perşembe**
 
+**Ders sunumu:** [Metinler ve palindrom (PDF)](sunum-metinler-ve-palindrom.pdf)
+
 ## Python’da metinler ve palindrom
 
 Bu haftanın görevleri [İsim kartı](soru1_isim_karti.py), [Palindrom dedektifi](soru2_palindrom_dedektifi.py) ve [Palindrom cümle](soru3_palindrom_cumle.py).

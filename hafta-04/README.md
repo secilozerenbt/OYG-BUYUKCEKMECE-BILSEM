@@ -4,6 +4,8 @@
 
 **Son teslim tarihi: 7 Ocak 2027 Perşembe**
 
+**Ders sunumu:** [Sözlükler (PDF)](sunum-sozlukler.pdf)
+
 ## Python’da sözlükler
 
 Bu haftanın görevleri [Sözlük oluşturma](soru1_sozluk_olusturma.py) ve [Sözlüğe veri ekleme](soru2_sozluge_veri_ekleme.py).

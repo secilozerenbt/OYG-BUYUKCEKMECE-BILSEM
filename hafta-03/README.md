@@ -4,6 +4,8 @@
 
 **Son teslim tarihi: 7 Ocak 2027 Perşembe**
 
+**Ders sunumu:** [Listeler ve döngüler (PDF)](sunum-listeler-ve-donguler.pdf)
+
 ## Python’da listeler ve döngüler
 
 Bu haftanın görevleri [Sınıf listesi](soru1_sinif_listesi.py), [Not ortalaması](soru2_not_ortalamasi.py) ve [Tahmin oyunu+](soru3_tahmin_oyunu.py).
