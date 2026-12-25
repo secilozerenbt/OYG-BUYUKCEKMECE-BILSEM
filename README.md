@@ -2,9 +2,17 @@
 
 **Büyükçekmece Bilim ve Sanat Merkezi · ÖYG 1 Programı · Bilişim Teknolojileri Dersi**
 
+## [Ödev 05 · Python’da metinler ve palindrom](hafta-05)
+
+Bu haftanın üç görevi **İsim kartı**, **Palindrom dedektifi** ve **Palindrom cümle**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-05).
+
+Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuzda** `hafta-05` klasörüne kaydedin.
+
+---
+
 ## [Ödev 04 · Python’da sözlükler](hafta-04)
 
-Bu haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri ekleme**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-04).
+Dördüncü haftanın iki görevi **Sözlük oluşturma** ve **Sözlüğe veri ekleme**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-04).
 
 Çözümlerinizi daha önce benimle paylaştığınız **kendi GitHub deponuzda** `hafta-04` klasörüne kaydedin.
 
