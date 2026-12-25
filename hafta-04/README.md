@@ -2,6 +2,8 @@
 
 **Büyükçekmece BİLSEM · 4. Hafta · 18–24 Aralık 2026**
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 ## Python’da sözlükler
 
 Bu haftanın görevleri [Sözlük oluşturma](soru1_sozluk_olusturma.py) ve [Sözlüğe veri ekleme](soru2_sozluge_veri_ekleme.py).

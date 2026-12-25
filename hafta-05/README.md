@@ -2,6 +2,8 @@
 
 **Büyükçekmece BİLSEM · 5. Hafta · 25–31 Aralık 2026**
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 ## Python’da metinler ve palindrom
 
 Bu haftanın görevleri [İsim kartı](soru1_isim_karti.py), [Palindrom dedektifi](soru2_palindrom_dedektifi.py) ve [Palindrom cümle](soru3_palindrom_cumle.py).

@@ -2,6 +2,8 @@
 
 **Büyükçekmece BİLSEM · 3. Hafta · 7–13 Aralık 2026**
 
+**Son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 ## Python’da listeler ve döngüler
 
 Bu haftanın görevleri [Sınıf listesi](soru1_sinif_listesi.py), [Not ortalaması](soru2_not_ortalamasi.py) ve [Tahmin oyunu+](soru3_tahmin_oyunu.py).

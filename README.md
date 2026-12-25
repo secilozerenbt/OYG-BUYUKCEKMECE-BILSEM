@@ -2,6 +2,8 @@
 
 **Büyükçekmece Bilim ve Sanat Merkezi · ÖYG 1 Programı · Bilişim Teknolojileri Dersi**
 
+**Bütün ödevler için son teslim tarihi: 7 Ocak 2027 Perşembe**
+
 ## [Ödev 05 · Python’da metinler ve palindrom](hafta-05)
 
 Bu haftanın üç görevi **İsim kartı**, **Palindrom dedektifi** ve **Palindrom cümle**. [Soruları, ipuçlarını ve teslim adımlarını inceleyin](hafta-05).
